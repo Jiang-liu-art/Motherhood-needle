@@ -9,6 +9,7 @@ const phrase =
   "Materials: Breast Milk, Latex, Rubber, Needle, Salt.\n" +
   "Motherhood—a fate threaded by pain and love—is an endurance drifting toward its own vanishing.\n" +
   "母职是一场痛苦与爱交织的宿命，是一场走向消逝的忍耐。";
+
 let fontSize = 18;
 
 // density control (default denser)
